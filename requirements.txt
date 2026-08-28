@@ -2,7 +2,7 @@
 python-telegram-bot>=22.8
 phonenumbers>=8.13.30
 pydantic>=2.7.0
-pydantic-settings>=2.2.1
+pydantic-settings>=2.15.0
 python-dotenv>=1.2.3
 httpx>=0.28.1
 aiosqlite>=0.22.1
